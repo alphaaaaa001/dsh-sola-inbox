@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sola 外部事件入口",
+    "description": "本地 HTTP 入口：把外部事件和 Alertmanager webhook 转成固定 DSH 会话的提示词。",
+    "detail": "docs/DETAIL.md"
+  }
+}

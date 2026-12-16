@@ -1,0 +1,24 @@
+{
+  "name": "@local/sola-inbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local HTTP ingress that turns external events into prompts for a fixed DSH session.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

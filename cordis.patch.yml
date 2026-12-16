@@ -1,0 +1,13 @@
+# DSH 外部事件入口（模板配置）——安装前把下面几项改成自己的值：
+#   tokenFile  存 token 的文件（权限只给自己；不要提交进 git）
+#   sessionId  目标会话的 id（在目标会话的终端里读 $env:DSH_SESSION_ID）
+#   bindHost   要跨机接收就填本机的内网地址（如 Tailscale 地址），不要填 0.0.0.0
+- insert:
+    - id: sola-inbox
+      name: '@local/sola-inbox'
+      config:
+        bindHost: '127.0.0.1'
+        port: 18790
+        tokenFile: ''
+        sessionId: ''
+        mode: steer

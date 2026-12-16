@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sola inbox",
+    "description": "Local HTTP ingress that turns external events and Alertmanager webhooks into prompts for a fixed DSH session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
